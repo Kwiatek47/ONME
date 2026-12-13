@@ -1,0 +1,266 @@
+.kiosk .measureLink {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: 2.55rem;
+  justify-content: space-between;
+  width: 100%;
+  font-size: 0.96rem;
+  font-weight: 690;
+}
+.measureLink > span {
+  display: flex;
+  gap: 0.43em;
+  align-items: center;
+}
+.measureLink > span:first-child {
+  color: #d30028;
+}
+.measureLink > span:last-child {
+  font-size: 0.85em;
+  color: #51525a;
+  font-weight: 570;
+}
+.measureLink svg {
+  width: 1.24em;
+}
+.kiosk .measureLink[aria-pressed="true"] > span:first-child {
+  color: #116348;
+}
+.kiosk .measureLink + .actions {
+  margin-top: 0.24rem;
+}
+.kiosk dialog:has(.measureForm) {
+  width: min(92vw, 53rem);
+  max-height: 94dvh;
+  color: var(--ink);
+  text-align: left;
+}
+.kiosk .modal:has(.measureForm) {
+  padding: 1.7rem 2rem 1.3rem;
+}
+.kiosk .measureForm h2 {
+  margin-bottom: 0.28rem;
+  font-size: 2rem;
+  font-weight: 790;
+  letter-spacing: -0.05em;
+}
+.measureSub,
+.measureHint,
+.measureAdvice,
+.measurePrivacy {
+  line-height: 1.4;
+  color: #50535b;
+}
+.measureSub {
+  padding-right: 2.5rem;
+  font-size: 1.02rem;
+}
+.measureLayout {
+  display: grid;
+  grid-template-columns: 1.52fr 1fr;
+  gap: 1.45rem;
+  margin-top: 1.3rem;
+}
+.measureGrid {
+  display: grid;
+  grid-template-columns: 31% 1fr;
+  gap: 1rem;
+}
+.measureFigure {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  max-height: 16.5rem;
+  border-radius: 0.85rem;
+  padding: 0.45rem;
+  stroke-width: 1;
+  background: radial-gradient(white, #f0f1f4);
+}
+.measureFields {
+  display: grid;
+  gap: 0.46rem;
+}
+.measureFields label {
+  display: flex;
+  align-items: center;
+  border: 1px solid #d5d7dd;
+  border-radius: 0.78rem;
+  padding: 0 0.88rem;
+  min-height: 3.72rem;
+  font-size: 0.93rem;
+  cursor: text;
+  color: #5a5d64;
+}
+.measureFields label.editing {
+  background: #fff5f6;
+  border-color: var(--red);
+  box-shadow: 0 0 0 1px var(--red);
+}
+.measureFields span {
+  color: var(--ink);
+  font-weight: 640;
+  flex: auto;
+}
+.measureFields input {
+  text-align: right;
+  font-size: 1.2rem;
+  color: var(--ink);
+  font-weight: 750;
+  width: 3.7rem;
+  padding: 0 0.4rem;
+  outline: none;
+}
+.measureFields input::selection {
+  background: #ffd1d8;
+}
+.measureHint {
+  font-size: 0.92rem;
+  margin-top: 0.7rem;
+  min-height: 2.8rem;
+}
+.measureKeys {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.45rem;
+}
+.measureKeys button {
+  background: #eff0f3;
+  font-weight: 690;
+  font-size: 1.5rem;
+  border-radius: 0.72rem;
+  display: grid;
+  place-items: center;
+  min-height: 3.65rem;
+  touch-action: manipulation;
+}
+.measureKeys button.dark {
+  background: var(--ink);
+  color: white;
+}
+.measureKeys button:active {
+  background: #d5d9de;
+  color: var(--ink);
+}
+.measureKeys svg {
+  width: 1.12em;
+}
+.measureAdvice {
+  display: grid;
+  gap: 0.1rem;
+  margin: 1.1rem 0 0.85rem;
+  padding: 1rem 1.1rem;
+  border-radius: 0.8rem;
+  background: #f6f7f8;
+  align-content: center;
+  min-height: 5rem;
+  font-size: 0.98rem;
+}
+.measureAdvice b {
+  font-size: 1.15rem;
+  color: var(--ink);
+}
+.measureChoices,
+.measurePrivacy {
+  display: flex;
+  gap: 0.6rem;
+  align-items: center;
+}
+.measureChoices .btn {
+  flex: auto;
+  padding-inline: 0.7rem;
+}
+.measurePrivacy {
+  font-size: 0.86rem;
+  min-height: 2.9rem;
+  margin-top: 0.6rem;
+}
+.measurePrivacy button {
+  margin-left: auto;
+  color: #b5001c;
+}
+@media (orientation: portrait), (max-width: 810px) {
+  .kiosk dialog:has(.measureForm) {
+    width: min(92vw, 36rem);
+  }
+  .measureLayout {
+    grid-template-columns: 1fr;
+    gap: 0.6rem;
+    margin-top: 1.1rem;
+  }
+  .measureGrid {
+    grid-template-columns: 27% 1fr;
+  }
+  .measureKeys button {
+    min-height: 3.7rem;
+  }
+  .measureFields label {
+    font-size: 1.07rem;
+  }
+  .measureChoices {
+    flex-wrap: wrap;
+  }
+  .measureChoices .btn {
+    min-width: 8rem;
+  }
+  .kiosk .measureLink {
+    font-size: 1rem;
+    min-height: 3rem;
+  }
+  .measurePrivacy {
+    font-size: 0.82rem;
+  }
+}
+@media (orientation: landscape) and (max-height: 800px) {
+  .kiosk .modal:has(.measureForm) {
+    padding: 1rem 1.55rem 0.5rem;
+  }
+  .measureAdvice {
+    margin: 0.65rem 0;
+    min-height: 4rem;
+    padding: 0.6rem;
+  }
+  .measureLayout {
+    margin-top: 0.8rem;
+  }
+  .measureGrid {
+    grid-template-columns: 27% 1fr;
+  }
+  .measureFields label {
+    min-height: 3.1rem;
+  }
+  .measureFigure {
+    height: 14rem;
+  }
+  .measureHint {
+    margin-top: 0.35rem;
+  }
+}
+.chestEase {
+  border-top: 1px solid #dfe0e4;
+  margin-top: 0.45rem;
+  padding-top: 0.45rem;
+  font-size: 0.9em;
+}
+.chestEase div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin: 0.35rem 0;
+}
+.chestEase div span {
+  flex: auto;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+  background: white;
+  padding: 0.32rem;
+  border-radius: 0.4rem;
+  white-space: nowrap;
+}
+.chestEase div .suggested {
+  color: #141519;
+  box-shadow: inset 0 0 0 1.5px var(--red);
+}
+.chestEase small {
+  font-size: 0.95em;
+}

@@ -1,0 +1,8 @@
+.env*
+.git
+__pycache__
+*.pyc
+*.db
+*.pem
+*.mov
+*.mp4

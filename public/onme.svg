@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 193 44" role="img" aria-label="ONME">
+  <title>ONME</title>
+  <g transform="translate(9 0) skewX(-11)" fill="#111216">
+    <path fill-rule="evenodd" d="M22 0C8 0 0 8 0 22s8 22 22 22 22-8 22-22S36 0 22 0Zm0 11c5.4 0 8 3.8 8 11s-2.6 11-8 11-8-3.8-8-11 2.6-11 8-11Z"/>
+    <path d="M46 1h13l15 21V1h13v42H74L59 22v21H46Z"/>
+    <g fill="#eb002b">
+      <path d="M91 1h16l10 20 10-20h16v42h-13V21l-10 19h-6l-10-19v22H91Z"/>
+      <path d="M147 1h36v10.5h-22v5h19V27h-19v5.5h22V43h-36Z"/>
+    </g>
+  </g>
+</svg>

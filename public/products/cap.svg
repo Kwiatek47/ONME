@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 236">
+<defs><linearGradient id="a" x2="0.8" y2="0.3"><stop stop-color="#9f0012"/><stop offset=".55" stop-color="#f51b39"/><stop offset="1" stop-color="#c00a24"/></linearGradient></defs>
+<ellipse cx="180" cy="10" rx="14" ry="9" fill="#9e0319"/><path d="M22 169 Q16 10 180 9 Q344 10 338 169 Q180 195 22 169" fill="url(#a)"/>
+<path d="M75 160Q80 41 180 9Q280 43 285 160M180 9V155" stroke="#780014" opacity=".32" fill="none" stroke-width="2"/><text text-anchor="middle" x="180" y="115" font-weight="900" font-family="sans-serif" font-size="39" fill="white">POLSKA</text><path d="M22 169Q180 123 338 169L302 222Q292 232 257 224Q180 193 103 224Q68 232 58 222Z" fill="#a30019"/><path d="M22 169Q180 115 338 169L302 217Q292 226 257 218Q180 181 103 218Q68 226 58 217Z" fill="url(#a)"/></svg>

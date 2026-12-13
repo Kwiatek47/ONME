@@ -84,3 +84,4 @@ playwright-report/
 *.tar*
 *.7z
 *.har
+/deploy/

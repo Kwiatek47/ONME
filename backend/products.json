@@ -1,0 +1,311 @@
+[
+  {
+    "id": "home",
+    "name": "Koszulka domowa",
+    "category": "jersey",
+    "description": "Nike Stadium 2026. Biała koszulka z czerwonym dekoltem i jasnym wzorem na rękawach.",
+    "price": 214.99,
+    "currency": "PLN",
+    "image": "/products/stadium.png",
+    "tryOnImage": "/products/214290.png",
+    "sourceUrl": "https://www.r-gol.com/koszulka-reprezentacji-polski-nike-2026-domowa-stadium-bialy,p-214290",
+    "productUrl": "https://www.r-gol.com/koszulka-reprezentacji-polski-nike-2026-domowa-stadium-bialy,p-214290",
+    "imageSource": "https://files.r-gol.com/LP/PNT26/img/stadium_home.png",
+    "overlaySource": "https://gfx.r-gol.com/media/res/products/290/214290/io8507-100_9.webp",
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "XXXL"
+    ],
+    "stock": null,
+    "colors": [
+      "biały",
+      "czerwony"
+    ],
+    "fit": "regular",
+    "tags": [
+      "mecz",
+      "stadion",
+      "klasyczny",
+      "minimalistyczny"
+    ],
+    "isDemo": false,
+    "model3D": "/models/home.glb",
+    "fitProfile": "regular",
+    "sizeChart": "nikeMen"
+  },
+  {
+    "id": "away",
+    "name": "Koszulka wyjazdowa",
+    "category": "jersey",
+    "description": "Nike Stadium 2026. Głęboka czerwień Noble Red i tonalny wzór na całej koszulce.",
+    "price": 284.99,
+    "currency": "PLN",
+    "image": "/products/214285.png",
+    "tryOnImage": "/products/214285.png",
+    "sourceUrl": "https://www.r-gol.com/koszulka-reprezentacji-polski-nike-2026-wyjazdowa-stadium-czerwony,p-214285",
+    "productUrl": "https://www.r-gol.com/koszulka-reprezentacji-polski-nike-2026-wyjazdowa-stadium-czerwony,p-214285",
+    "imageSource": "https://gfx.r-gol.com/media/res/products/285/214285/io8505-625_9.webp",
+    "overlaySource": "https://gfx.r-gol.com/media/res/products/285/214285/io8505-625_9.webp",
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "XXXL"
+    ],
+    "stock": null,
+    "colors": [
+      "czerwony",
+      "bordowy"
+    ],
+    "fit": "regular",
+    "tags": [
+      "mecz",
+      "stadion",
+      "sportowy"
+    ],
+    "isDemo": false,
+    "model3D": "/models/away.glb",
+    "fitProfile": "regular",
+    "sizeChart": "nikeMen"
+  },
+  {
+    "id": "club",
+    "name": "Bluza Nike Club",
+    "category": "hoodie",
+    "description": "Model 2026 z kapturem, kieszenią i grafiką z orłem. Na chłodniejsze wieczory.",
+    "price": 224.99,
+    "currency": "PLN",
+    "image": "/products/215020.png",
+    "tryOnImage": "/products/215020.png",
+    "sourceUrl": "https://www.r-gol.com/bluza-z-kapturem-reprezentacji-polski-nike-2026-club-bordowy,p-215020",
+    "productUrl": "https://www.r-gol.com/bluza-z-kapturem-reprezentacji-polski-nike-2026-club-bordowy,p-215020",
+    "imageSource": "https://gfx.r-gol.com/media/res/products/20/215020/io8534-677_1.webp",
+    "overlaySource": "https://gfx.r-gol.com/media/res/products/20/215020/io8534-677_1.webp",
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "stock": null,
+    "colors": [
+      "bordowy",
+      "czerwony"
+    ],
+    "fit": "swobodny",
+    "tags": [
+      "casual",
+      "mecz",
+      "stadion",
+      "codzienny",
+      "ciepły"
+    ],
+    "isDemo": false,
+    "model3D": "/models/club.glb",
+    "fitProfile": "relaxed",
+    "sizeChart": "nikeMen"
+  },
+  {
+    "id": "scarf",
+    "name": "Szalik Polska",
+    "category": "scarf",
+    "description": "Szalik PZPN Polska I z frędzlami w barwach reprezentacji.",
+    "price": 45.99,
+    "currency": "PLN",
+    "image": "/products/210162.png",
+    "tryOnImage": "/products/210162.png",
+    "sourceUrl": "https://www.r-gol.com/szalik-pzpn-polska-i,p-210162",
+    "productUrl": "https://www.r-gol.com/szalik-pzpn-polska-i,p-210162",
+    "imageSource": "https://gfx.r-gol.com/media/res/products/162/210162/szal-polskai_1.webp",
+    "overlaySource": "https://gfx.r-gol.com/media/res/products/162/210162/szal-polskai_1.webp",
+    "availableSizes": [
+      "UNI"
+    ],
+    "stock": null,
+    "colors": [
+      "biały",
+      "czerwony"
+    ],
+    "fit": "uniwersalny",
+    "tags": [
+      "mecz",
+      "stadion",
+      "kibic"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "match",
+    "name": "Koszulka Match",
+    "category": "jersey",
+    "description": "Nike Match 2026. Domowy wariant meczowy z czerwonymi detalami.",
+    "price": 314.99,
+    "currency": "PLN",
+    "image": "/products/match.png",
+    "tryOnImage": "/products/214301.png",
+    "sourceUrl": "https://www.r-gol.com/koszulka-reprezentacji-polski-nike-2026-domowa-match-bialy,p-214301",
+    "productUrl": "https://www.r-gol.com/koszulka-reprezentacji-polski-nike-2026-domowa-match-bialy,p-214301",
+    "imageSource": "https://files.r-gol.com/LP/PNT26/img/match_home.png",
+    "overlaySource": "https://gfx.r-gol.com/media/res/products/301/214301/io8528-100_15.webp",
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "XXXL"
+    ],
+    "stock": null,
+    "colors": [
+      "biały",
+      "czerwony"
+    ],
+    "fit": "dopasowany",
+    "tags": [
+      "mecz",
+      "sportowy"
+    ],
+    "isDemo": false,
+    "model3D": "/models/match.glb",
+    "fitProfile": "athletic",
+    "sizeChart": "nikeMen"
+  },
+  {
+    "id": "women",
+    "name": "Wyjazdowa damska",
+    "category": "jersey",
+    "description": "Nike Stadium 2026. Czerwony wariant damski z delikatnym wzorem.",
+    "price": 214.99,
+    "currency": "PLN",
+    "image": "/products/214298.png",
+    "tryOnImage": "/products/214298.png",
+    "sourceUrl": "https://www.r-gol.com/koszulka-reprezentacji-polski-nike-2026-wyjazdowa-stadium-damska-czerwony,p-214298",
+    "productUrl": "https://www.r-gol.com/koszulka-reprezentacji-polski-nike-2026-wyjazdowa-stadium-damska-czerwony,p-214298",
+    "imageSource": "https://gfx.r-gol.com/media/res/products/298/214298/io8565-663_1.webp",
+    "overlaySource": "https://gfx.r-gol.com/media/res/products/298/214298/io8565-663_1.webp",
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": null,
+    "colors": [
+      "czerwony"
+    ],
+    "fit": "regular",
+    "tags": [
+      "mecz",
+      "sportowy"
+    ],
+    "isDemo": false,
+    "model3D": "/models/women.glb",
+    "fitProfile": "tapered",
+    "sizeChart": "nikeWomen"
+  },
+  {
+    "id": "retro",
+    "name": "Koszulka Retro 1974",
+    "category": "tee",
+    "description": "Szary T-shirt z grafiką Retro Kadra 1974. Do jeansów na co dzień.",
+    "price": 45.99,
+    "currency": "PLN",
+    "image": "/products/187105.png",
+    "tryOnImage": "/products/187105.png",
+    "sourceUrl": "https://www.r-gol.com/koszulka-retro-kadra-1974-szary,p-187105",
+    "productUrl": "https://www.r-gol.com/koszulka-retro-kadra-1974-szary,p-187105",
+    "imageSource": "https://gfx.r-gol.com/media/res/products/105/187105/tshirt-pzpn-1974_1.webp",
+    "overlaySource": "https://gfx.r-gol.com/media/res/products/105/187105/tshirt-pzpn-1974_1.webp",
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "XXXL"
+    ],
+    "stock": null,
+    "colors": [
+      "szary"
+    ],
+    "fit": "regular",
+    "tags": [
+      "casual",
+      "codzienny",
+      "retro",
+      "neutralny"
+    ],
+    "isDemo": false,
+    "model3D": "/models/retro.glb",
+    "fitProfile": "regular",
+    "sizeChart": null
+  },
+  {
+    "id": "bucket",
+    "name": "Kapelusz Polska",
+    "category": "cap",
+    "description": "Biało-czerwony kapelusz kibica Unisport z napisem Polska.",
+    "price": 40.99,
+    "currency": "PLN",
+    "image": "/products/218302.png",
+    "tryOnImage": "/products/218302.png",
+    "sourceUrl": "https://www.r-gol.com/kapelusz-reprezentacji-polski-unisport,p-218302",
+    "productUrl": "https://www.r-gol.com/kapelusz-reprezentacji-polski-unisport,p-218302",
+    "imageSource": "https://gfx.r-gol.com/media/res/products/302/218302/u240027-pl_1.webp",
+    "overlaySource": "https://gfx.r-gol.com/media/res/products/302/218302/u240027-pl_1.webp",
+    "availableSizes": [
+      "UNI"
+    ],
+    "stock": null,
+    "colors": [
+      "biały",
+      "czerwony"
+    ],
+    "fit": "uniwersalny",
+    "tags": [
+      "casual",
+      "stadion"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "cap",
+    "name": "Czapka Polska",
+    "category": "cap",
+    "description": "Czapka z daszkiem i prostym białym napisem. Model pokazowy.",
+    "price": 49,
+    "currency": "PLN",
+    "image": "/products/cap.svg",
+    "tryOnImage": "/products/cap.svg",
+    "sourceUrl": "/products/cap.svg",
+    "productUrl": "/products/cap.svg",
+    "imageSource": "/products/cap.svg",
+    "overlaySource": "/products/cap.svg",
+    "availableSizes": [
+      "UNI"
+    ],
+    "stock": null,
+    "colors": [
+      "czerwony"
+    ],
+    "fit": "uniwersalny",
+    "tags": [
+      "casual",
+      "minimalistyczny"
+    ],
+    "isDemo": true
+  }
+]
